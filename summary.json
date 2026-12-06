@@ -1,0 +1,43 @@
+{
+  "roll_no": 18,
+  "sample_size": 9000,
+  "raw_rows": 129880,
+  "best_method": "Gradient Boosting",
+  "k": 3,
+  "contact_pct": 40,
+  "capacity_max_pct": 40,
+  "cost_missed": 3,
+  "cost_wasted": 1,
+  "unhappy_rate_sample_pct": 56.6,
+  "validation_metrics": {
+    "Method": "Gradient Boosting",
+    "Setting": "default",
+    "ROC AUC": 0.9903,
+    "PR AUC": 0.9921,
+    "Unhappy reached in top 40% (%)": 70.4322,
+    "Accuracy": 0.9517,
+    "Precision": 0.9559,
+    "Recall": 0.9587,
+    "F1": 0.9573,
+    "TN": 737,
+    "FP": 45,
+    "FN": 42,
+    "TP": 976
+  },
+  "test_metrics_at_0_5": {
+    "ROC AUC": 0.9927255689155307,
+    "PR AUC": 0.9938223834727771,
+    "Unhappy reached in top 40% (%)": 70.43222003929273,
+    "Accuracy": 0.9572222222222222,
+    "Precision": 0.9537126325940212,
+    "Recall": 0.9715127701375246,
+    "F1": 0.9625304136253041,
+    "TN": 734.0,
+    "FP": 48.0,
+    "FN": 29.0,
+    "TP": 989.0
+  },
+  "n_train": 5400,
+  "n_val": 1800,
+  "n_test": 1800
+}
